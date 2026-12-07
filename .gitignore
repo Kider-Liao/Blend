@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Local configuration and generated assets
+.env
+.aws/
+.blend_state/
+assets/
+tmp/
+tmp*
+*.onnx
+*.onnx.data
